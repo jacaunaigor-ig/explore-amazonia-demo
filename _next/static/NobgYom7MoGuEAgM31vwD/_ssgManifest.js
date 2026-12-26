@@ -1,1 +1,0 @@
-self.__SSG_MANIFEST=new Set(["\u002F[idioma]","\u002F[idioma]\u002Fdestino\u002F[id]","\u002F[idioma]\u002Ffontes","\u002F[idioma]\u002Fprevisao"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
